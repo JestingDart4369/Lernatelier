@@ -136,9 +136,20 @@ heute habe ich das relay in die Discobox eingefügt zuhause mus ich den wackel K
 
 ### Planung 27.11.2026
 
-- [ ] Discobox Base Lautsprecher teil designen
-- [ ] Discobox Base Strom Teil designen
-- [ ] Discobox Base Stark Storm designen
+- [x] Discobox Teile Block outs machen
+- [x] Discobox Dokumentation updaten
+- [x] Dokumentation Homelab Updaten
+- [x] Google site index nachsehen crawling und updaten und hinzufügen von sitemaps.
+
+#### Tagesreflexion
+
+Blockouts meiner teile erstellt und eine 1 design erstellt das später noch verfeinert wird zudem habe ich mein Gespräch mit her Lauk gehabt und ich have sitemaps für meine api hinzugefügt so das diese nicht mehr von google gecrawlt wird zudem habe ich weites Wegs meine Dokumentation erneuert und andere administrative teile.
+
+### Planung 04.12.2026
+
+- [ ] Discobox Desing verbesser das es genügend ist.
+- [ ] Implement with TDD a wifi conection for arduino.
+- [ ] Implement Tiny web app for starting disco and settings(.local address)
 
 #### Tagesreflexion
 
