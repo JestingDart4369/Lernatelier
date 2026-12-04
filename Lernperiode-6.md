@@ -147,9 +147,19 @@ Blockouts meiner teile erstellt und eine 1 design erstellt das später noch verf
 
 ### Planung 04.12.2026
 
-- [ ] Discobox Desing verbesser das es genügend ist.
-- [ ] Implement with TDD a wifi conection for arduino.
-- [ ] Implement Tiny web app for starting disco and settings(.local address)
+- [x] Discobox Desing verbesser das es genügend ist.
+- [x] Implement with TDD a wifi conection for arduino.
+- [x] Implement Tiny web app for starting disco and settings(.local address)
+
+#### Tagesreflexion
+
+heute habe ich api eingebunden so das man nun von überall durch ein login auf die Discobox zugreifen kan auch habe ich eine Roadmap für die nächsten Monate gemacht und geplant t was ich machen möchte sobald in 2027 meine MemoMind glasses ankommen (einen sbb timetable app und Pendler app als erstes für mehr sieh e Bilder an).
+
+### Planung 11.12.2026
+
+- [ ] Discobox parts bestellen.
+- [ ] api updaten auf production server
+- [ ] Discobox Dokumentation updaten und  Buchhaltung führen.
 
 #### Tagesreflexion
 
