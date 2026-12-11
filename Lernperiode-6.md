@@ -157,9 +157,19 @@ heute habe ich api eingebunden so das man nun von überall durch ein login auf d
 
 ### Planung 11.12.2026
 
-- [ ] Discobox parts bestellen.
-- [ ] api updaten auf production server
-- [ ] Discobox Dokumentation updaten und  Buchhaltung führen.
+- [x] Discobox parts bestellen.
+- [x] api updaten auf production server
+- [x] Discobox Dokumentation updaten und  Buchhaltung führen.
+
+#### Tagesreflexion
+
+Heute habe ich viele neue teile für die Discobox gekauft und geplant wie ich mit dieser weiterführen werden auch habe ich teile der documentation aktualisiert und buchhaltung geführt. dazu habe ich mein neues api update auf production gestartet und Getestet. zudem habe ich heute mir für mein Projekt welches ich nach den Weinachsferien anfangen werde gelesen durch die docs.
+
+### Planung 18.12.2026
+
+- [ ] Documentation MemoMind One lesen basics
+- [ ] Documentation MemoMind One lesen Advanced and communication
+- [ ] Basic program schreiben einfach mal visuals und communication between app and glasses.
 
 #### Tagesreflexion
 
